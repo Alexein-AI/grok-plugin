@@ -1,8 +1,8 @@
 {
   "name": "alexein",
   "displayName": "Alexein AI",
-  "version": "1.0.0",
-  "description": "Long-term memory for Grok Build: it searches what you have told it before answering and saves what it learns, across sessions and every AI tool you connect. Signs in once, through your browser.",
+  "version": "1.0.1",
+  "description": "Memory layer for your AI agents, your apps, and you. In Grok Build, it searches what you have told it before answering and saves what it learns, across sessions and every AI tool you connect. Signs in once, through your browser.",
   "author": {
     "name": "Alexein AI",
     "email": "zainali@alexein.ai",
